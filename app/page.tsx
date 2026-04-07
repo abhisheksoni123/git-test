@@ -3,6 +3,7 @@ export default function Home() {
     <div>
       <span>Login page</span>
       <span>Dashboard page</span>
+      <span>Payment page</span>
     </div>
   );
 }
